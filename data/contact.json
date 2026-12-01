@@ -1,0 +1,25 @@
+{
+  "email": "enzo.lazzarato.pro@gmail.com",
+  "phone": "07-50-63-26-24",
+  "location": "Bordeaux, France",
+  "links": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/enzo-lazzarato",
+      "url": "https://linkedin.com/in/enzo-lazzarato/"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@enzo-zsh",
+      "url": "https://github.com/enzo-zsh"
+    },
+    {
+      "id": "cv",
+      "label": "CV / Profil GitHub",
+      "handle": "github.com/enzo-zsh",
+      "url": "https://github.com/enzo-zsh"
+    }
+  ]
+}

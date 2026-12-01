@@ -1,0 +1,37 @@
+{
+  "name": "Enzo Lazzarato",
+  "handle": "enzo-zsh",
+  "title": "Ingénieur en cybersécurité",
+  "status": "En recherche d'un poste en CDI",
+  "experienceSummary": "3 ans d'expérience en alternance",
+  "about": "Après 3 ans d'expérience en alternance, je recherche un poste en CDI en tant qu'ingénieur cybersécurité. Mon profil est orienté cybersécurité, systèmes UNIX, logiciels libres et innovation technique, avec une forte culture liée à l'open-source. Curieux, autonome et créatif, je suis passionné par l'informatique, l'optimisation des systèmes et les technologies à forte dimension produit.",
+  "pillars": [
+    {
+      "code": "SYS-01",
+      "title": "Cybersécurité & défense opérationnelle",
+      "description": "Administration EDR/XDR et SIEM (Wazuh), gestion des vulnérabilités et durcissement des environnements serveurs et postes de travail."
+    },
+    {
+      "code": "SYS-02",
+      "title": "Systèmes UNIX & logiciels libres",
+      "description": "Pratique quotidienne des environnements GNU/Linux, BSD et macOS avec une attention particulière portée à l'open-source et à la souveraineté technique."
+    },
+    {
+      "code": "SYS-03",
+      "title": "Architecture, réseau & produit",
+      "description": "Conception d'infrastructures virtualisées (Proxmox VE, Docker/LXC/Podman), sécurisation réseau (OPNsense, IPSec) et sensibilité à l'ergonomie produit."
+    }
+  ],
+  "avatar": {
+    "src": "assets/images/memoji-elazzarato.png",
+    "alt": "Portrait Memoji d'Enzo Lazzarato",
+    "width": 400,
+    "height": 399
+  },
+  "meta": {
+    "version": "2.0.0",
+    "updated": "01/12/2026",
+    "license": "GPL-3.0",
+    "builtWith": "Développé à l'aide de Google Antigravity"
+  }
+}

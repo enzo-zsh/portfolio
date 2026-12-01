@@ -1,0 +1,59 @@
+[
+  {
+    "id": "EXP-02",
+    "role": "Ingénieur Sécurité IT Junior",
+    "contract": "Alternance",
+    "company": "Compagnie Fiduciaire",
+    "initials": "CF",
+    "period": "2024 - 2026",
+    "metrics": [
+      "-20% de CVE sur le parc serveur (Wazuh)",
+      "1 300 envois/mois · 63% de signalements (phishing)"
+    ],
+    "environment": [
+      "Wazuh",
+      "EDR / XDR",
+      "SIEM",
+      "SOC",
+      "FreshRSS",
+      "RGPD"
+    ],
+    "description": [
+      "Administration EDR/SIEM et maintien en conditions opérationnelles (MCO/MCS).",
+      "Gestion de projets sécurité, dont la migration vers une nouvelle solution EDR/XDR.",
+      "Patch-management via Wazuh : réduction de 20% des CVE sur le parc serveur.",
+      "Collaboration avec le SOC pour l'optimisation de la détection et la réponse aux incidents.",
+      "Sensibilisation interne : campagnes de phishing (1300 envois/mois, 63% de signalements) et newsletters cyber.",
+      "Structuration de la veille cybersécurité (FreshRSS) ciblée sur les menaces et le RGPD."
+    ]
+  },
+  {
+    "id": "EXP-01",
+    "role": "Administrateur système et réseau",
+    "contract": "Alternance",
+    "company": "Placeloop",
+    "initials": "PL",
+    "period": "2023 - 2024",
+    "metrics": [
+      "Infrastructure virtualisée 100% open-source",
+      "~200 appareils centralisés sous GLPI"
+    ],
+    "environment": [
+      "Samba AD-DC",
+      "OPNsense",
+      "VPN IPSec",
+      "OpenVAS",
+      "Proxmox VE",
+      "LXC",
+      "Docker",
+      "GLPI"
+    ],
+    "description": [
+      "Déploiement Samba AD-DC : gestion des identités, GPO, et limitation stricte des droits administrateurs.",
+      "Renforcement de la sécurité des endpoints et réalisation d'audits de vulnérabilités avec OpenVAS.",
+      "Conception de la baie informatique et sécurisation réseau (pare-feu OPNsense, tunnels VPN IPSec).",
+      "Déploiement d'une infrastructure virtualisée 100% open-source (Proxmox VE, LXC, Docker).",
+      "Mise en place de la centralisation de l'inventaire IT via GLPI (environ 200 appareils)."
+    ]
+  }
+]

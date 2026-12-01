@@ -1,0 +1,30 @@
+[
+  {
+    "id": "EDU-04",
+    "degree": "Mastère Cybersécurité",
+    "school": "Sup de Vinci, Bordeaux",
+    "period": "2024 - 2026",
+    "level": "Bac+5"
+  },
+  {
+    "id": "EDU-03",
+    "degree": "Bachelor Système & Réseau, Cloud et Cybersécurité",
+    "school": "Sup de Vinci, Bordeaux",
+    "period": "2023 - 2024",
+    "level": "Bac+3"
+  },
+  {
+    "id": "EDU-02",
+    "degree": "BTS Services Informatiques aux Organisations (SISR)",
+    "school": "Lycée Gustave Eiffel, Bordeaux",
+    "period": "2021 - 2023",
+    "level": "Bac+2"
+  },
+  {
+    "id": "EDU-01",
+    "degree": "Bac Pro Systèmes Numériques (RISC)",
+    "school": "Lycée Jean-Monnet, Libourne",
+    "period": "2018 - 2021",
+    "level": "Baccalauréat professionnel"
+  }
+]

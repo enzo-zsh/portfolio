@@ -1,0 +1,182 @@
+/* ==========================================================================
+   Responsive Breakpoints, Accessibility & Print Rules
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .home-grid,
+  .about-layout,
+  .exp-entry,
+  .project-arch-grid,
+  .project-showcase,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-sidebar {
+    position: static;
+  }
+
+  .project-links-panel {
+    padding-left: 0;
+    padding-top: 1.25rem;
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .pillars-grid,
+  .directory-grid,
+  .soft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-domain-row {
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+
+  .skill-items-list {
+    grid-column: 1 / -1;
+  }
+
+  .index-row {
+    grid-template-columns: 76px 1fr;
+    gap: 0.35rem 1rem;
+  }
+
+  .index-year,
+  .index-summary,
+  .index-action {
+    grid-column: 2;
+  }
+
+  .edu-row {
+    grid-template-columns: 130px 1fr;
+  }
+
+  .edu-level,
+  .edu-school {
+    grid-column: 2;
+  }
+
+  .masthead-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .masthead-meta {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+    padding: 0.85rem 0 0;
+  }
+}
+
+@media (max-width: 780px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-strong);
+    padding: 1rem var(--gutter) 1.25rem;
+  }
+
+  .primary-nav.is-open {
+    display: block;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+
+  .nav-link {
+    padding: 0.65rem 0.75rem;
+    min-height: 44px;
+  }
+
+  .nav-link[aria-current="page"]::after {
+    left: 0;
+    right: auto;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 3px;
+    height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .pillars-grid,
+  .exp-summary-grid,
+  .projects-secondary-grid,
+  .directory-grid,
+  .soft-grid,
+  .traits-inline {
+    grid-template-columns: 1fr;
+  }
+
+  .directory-grid {
+    border-left: 1px solid var(--border-subtle);
+  }
+
+  .spec-row {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .skill-domain-row,
+  .edu-row {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+
+  .skill-items-list,
+  .edu-level,
+  .edu-school {
+    grid-column: auto;
+  }
+
+  .btn,
+  .theme-btn,
+  .menu-toggle,
+  .copy-btn {
+    min-height: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .site-header,
+  .theme-btn,
+  .menu-toggle,
+  .copy-btn,
+  .skip-link,
+  .site-footer {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .section-block {
+    border-top-color: #cccccc;
+  }
+}

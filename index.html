@@ -1,99 +1,170 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enzo Lazzarato - Portfolio</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Portfolio professionnel en cybersécurité — systèmes UNIX, sécurité opérationnelle, virtualisation et projets open-source.">
+  <title>Accueil — Portfolio Cybersécurité</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <span class="logo">PORTFOLIO Enzo L<span class="accent-dot">.</span></span>
-            <ul class="nav-menu">
-                <li><a href="#about-section">À Propos</a></li>
-                <li><a href="#skills-section">Compétences</a></li>
-                <li><a href="#experience-section">Expériences</a></li>
-                <li><a href="#education-section">Formations</a></li>
-                <li><a href="#projects-section">Projets</a></li>
-            </ul>
-            <div class="theme-switch-wrapper">
-                <label class="theme-switch" for="checkbox">
-                    <input type="checkbox" id="checkbox" checked />
-                    <span class="slider"></span>
-                </label>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-path" href="index.html" aria-label="Retour à l'accueil">
+        <span class="brand-user" id="brand-user">portfolio</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-route">index</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="about.html">À propos</a></li>
+          <li><a class="nav-link" href="experience.html">Expériences</a></li>
+          <li><a class="nav-link" href="projects.html">Projets</a></li>
+          <li><a class="nav-link" href="skills.html">Compétences</a></li>
+          <li><a class="nav-link" href="education.html">Formation</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">
+          <span class="theme-indicator" aria-hidden="true"></span>
+          <span data-theme-label>Thème : Clair</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="home-root">
+      <section class="home-opening" aria-labelledby="hero-name">
+        <div class="container home-grid">
+          <div>
+            <div class="home-eyebrow" id="hero-status"></div>
+            <h1 class="home-name" id="hero-name">Chargement...</h1>
+            <p class="home-role" id="hero-role"></p>
+            <p class="home-intro" id="hero-intro"></p>
+            <div class="btn-row home-actions">
+              <a class="btn btn-primary" href="experience.html">Consulter le parcours</a>
+              <a class="btn btn-secondary" href="contact.html">Prendre contact</a>
             </div>
-        </div>
-    </nav>
+          </div>
 
-    <section id="about-section" class="fullscreen-section hero-blur-bg">
-        <div class="container">
-            <div class="about-glass-card">
-                <div class="about-content-wrapper">
-                    <div class="about-text-block">
-                        <h1 id="hero-name">Loading...</h1>
-                        <h2 id="hero-title" class="accent-color">Loading...</h2>
-                        <p id="hero-about" class="large-text"></p>
-                        <div class="contact-links" id="contact-links"></div>
-                    </div>
-                    <div class="about-memoji-container">
-                        <div class="memoji-placeholder">
-                            <img src="https://raw.githubusercontent.com/enzo-zsh/portfolio/refs/heads/main/assets/memoji-elazzarato.png?raw=true" alt="Memoji Enzo" class="memoji-image">
-                            </div>
-                    </div>
-                </div>
+          <aside class="sys-dossier" aria-label="Fiche système du profil">
+            <div class="sys-dossier-head">
+              <span>SYS.PROFILE</span>
+              <span id="dossier-version">REV —</span>
             </div>
-        </div>
-    </section>
-
-    <section id="skills-section" class="fullscreen-section bg-alt">
-        <div class="container">
-            <h2 class="section-heading">Compétences</h2>
-            <div class="skills-wrapper">
-                <div class="skills-column">
-                    <h3 class="column-title">Hard Skills</h3>
-                    <ul id="hard-skills-list" class="minimal-list"></ul>
-                </div>
-                <div class="skills-column">
-                    <h3 class="column-title">Soft Skills</h3>
-                    <ul id="soft-skills-list" class="minimal-list"></ul>
-                </div>
+            <div class="sys-dossier-body">
+              <div class="portrait-row" id="hero-portrait"></div>
+              <dl class="spec-list" id="hero-spec-list"></dl>
             </div>
+          </aside>
         </div>
-    </section>
+      </section>
 
-    <section id="experience-section" class="fullscreen-section">
+      <section class="section-block" aria-labelledby="pillars-heading">
         <div class="container">
-            <h2 class="section-heading">Expériences</h2>
-            <div id="experience-list" class="timeline-container"></div>
+          <div class="section-header">
+            <div class="section-label">
+              <span class="section-code">01 / Domaines</span>
+              <h2 class="section-title" id="pillars-heading">Cœur d'expertise</h2>
+            </div>
+            <a class="section-link" href="skills.html">Toutes les compétences →</a>
+          </div>
+          <div class="pillars-grid" id="home-pillars"></div>
         </div>
-    </section>
+      </section>
 
-    <section id="education-section" class="fullscreen-section bg-alt">
+      <section class="section-block" aria-labelledby="exp-preview-heading">
         <div class="container">
-            <h2 class="section-heading">Formations</h2>
-            <div id="education-list" class="grid-layout"></div>
+          <div class="section-header">
+            <div class="section-label">
+              <span class="section-code">02 / Parcours</span>
+              <h2 class="section-title" id="exp-preview-heading">Expériences récentes</h2>
+            </div>
+            <a class="section-link" href="experience.html">Dossier complet →</a>
+          </div>
+          <div class="exp-summary-grid" id="home-experience"></div>
         </div>
-    </section>
+      </section>
 
-    <section id="projects-section" class="fullscreen-section">
+      <section class="section-block" aria-labelledby="projects-preview-heading">
         <div class="container">
-            <h2 class="section-heading">Projets Personnels</h2>
-            <div id="projects-list" class="grid-layout"></div>
+          <div class="section-header">
+            <div class="section-label">
+              <span class="section-code">03 / Réalisations</span>
+              <h2 class="section-title" id="projects-preview-heading">Projets sélectionnés</h2>
+            </div>
+            <a class="section-link" href="projects.html">Voir tous les projets →</a>
+          </div>
+          <div class="index-table" id="home-projects"></div>
         </div>
-    </section>
+      </section>
 
-    <footer>
+      <section class="section-block" aria-labelledby="directory-heading">
         <div class="container">
-            <p>&copy; <span id="year"></span> Enzo Lazzarato - Vibe-codé avec Gemini - Powered by Github Pages</p>
+          <div class="section-header">
+            <div class="section-label">
+              <span class="section-code">04 / Index</span>
+              <h2 class="section-title" id="directory-heading">Explorer les sections</h2>
+            </div>
+          </div>
+          <div class="directory-grid">
+            <a class="directory-cell" href="about.html">
+              <span class="directory-num">01 / ABOUT</span>
+              <span class="directory-name">À propos <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Positionnement, culture UNIX, logiciels libres et posture technique.</span>
+            </a>
+            <a class="directory-cell" href="experience.html">
+              <span class="directory-num">02 / EXPERIENCE</span>
+              <span class="directory-name">Expériences <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Missions en sécurité IT, SOC/EDR, systèmes et réseaux.</span>
+            </a>
+            <a class="directory-cell" href="projects.html">
+              <span class="directory-num">03 / PROJECTS</span>
+              <span class="directory-name">Projets <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Infrastructure auto-hébergée, outils open-source et réalisations web.</span>
+            </a>
+            <a class="directory-cell" href="skills.html">
+              <span class="directory-num">04 / SKILLS</span>
+              <span class="directory-name">Compétences <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Cartographie par domaine technique et qualités professionnelles.</span>
+            </a>
+            <a class="directory-cell" href="education.html">
+              <span class="directory-num">05 / EDUCATION</span>
+              <span class="directory-name">Formation <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Parcours académique en systèmes, réseaux et cybersécurité.</span>
+            </a>
+            <a class="directory-cell" href="contact.html">
+              <span class="directory-num">06 / CONTACT</span>
+              <span class="directory-name">Contact <span class="directory-arrow" aria-hidden="true">→</span></span>
+              <span class="directory-desc">Coordonnées directes, disponibilité et liens professionnels.</span>
+            </a>
+          </div>
         </div>
-    </footer>
+      </section>
+    </div>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div id="footer-meta">Chargement...</div>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/home.js"></script>
 </body>
 </html>

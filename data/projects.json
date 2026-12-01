@@ -1,0 +1,98 @@
+[
+  {
+    "id": "PRJ-01",
+    "title": "Homelab",
+    "year": "Depuis 2025",
+    "category": "Infrastructure & Auto-hébergement",
+    "layout": "architecture",
+    "featured": true,
+    "summary": "Auto-hébergement de services et déploiement d'un stockage cloud de type NAS sur serveur personnel afin de réduire la dépendance aux solutions propriétaires tierces.",
+    "description": [
+      "Auto-hébergement de divers services sur un serveur personnel.",
+      "Mise en place d'un stockage cloud de type NAS.",
+      "Réduction active de la dépendance aux solutions propriétaires tierces."
+    ],
+    "tags": [
+      "Auto-hébergement",
+      "Serveur personnel",
+      "NAS",
+      "Open-source"
+    ],
+    "links": []
+  },
+  {
+    "id": "PRJ-02",
+    "title": "@enzo-zsh - macOS Icons Library",
+    "year": "Depuis 2023",
+    "category": "Design système & Web",
+    "layout": "showcase",
+    "featured": true,
+    "summary": "Bibliothèque d'icônes pour macOS conçues intégralement (design des icônes et réalisation du site associé), diffusée également sur macOSicons.",
+    "description": [
+      "Une bibliothèque d'icônes pour macOS designées par moi-même (icônes et site).",
+      "Publication des créations sur la plateforme communautaire macOSicons."
+    ],
+    "tags": [
+      "macOS",
+      "Design d'icônes",
+      "Site web"
+    ],
+    "links": [
+      {
+        "label": "Site du projet",
+        "url": "https://enzo-zsh.github.io/my-icons/"
+      },
+      {
+        "label": "Profil macOSicons",
+        "url": "https://macosicons.com/u/enzo_lzrt"
+      }
+    ]
+  },
+  {
+    "id": "PRJ-03",
+    "title": "iWebAppStore",
+    "year": "Depuis 2022",
+    "category": "Web App / PWA",
+    "layout": "entry",
+    "featured": true,
+    "summary": "Une boutique de Progressive Web Apps (PWA) pour iOS, réalisée en No-code et hébergée sur la plateforme Adalo.",
+    "description": [
+      "Une boutique de PWA pour iOS, écrite en No-code.",
+      "Hébergement sur le site Adalo."
+    ],
+    "tags": [
+      "PWA",
+      "iOS",
+      "No-code",
+      "Adalo"
+    ],
+    "links": [
+      {
+        "label": "Site iWebAppStore",
+        "url": "https://enzo-zsh.github.io/iWebAppStore/app"
+      }
+    ]
+  },
+  {
+    "id": "PRJ-04",
+    "title": "Traducteur FR : DynamicLakePro",
+    "year": "2024 - 2026",
+    "category": "Localisation logicielle",
+    "layout": "compact",
+    "featured": false,
+    "summary": "Traduction française du logiciel macOS DynamicLakePro.",
+    "description": [
+      "Traducteur français du logiciel macOS : DynamicLakePro."
+    ],
+    "tags": [
+      "macOS",
+      "Traduction FR"
+    ],
+    "links": [
+      {
+        "label": "Site DynamicLakePro",
+        "url": "https://www.dynamiclake.com/dynamiclakepro"
+      }
+    ]
+  }
+]

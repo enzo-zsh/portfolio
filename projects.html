@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Projets personnels : infrastructure auto-hébergée, outils macOS, applications web et contributions.">
+  <title>Projets — Portfolio Cybersécurité</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-path" href="index.html" aria-label="Retour à l'accueil">
+        <span class="brand-user" id="brand-user">portfolio</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-route">projects</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="about.html">À propos</a></li>
+          <li><a class="nav-link" href="experience.html">Expériences</a></li>
+          <li><a class="nav-link" href="projects.html">Projets</a></li>
+          <li><a class="nav-link" href="skills.html">Compétences</a></li>
+          <li><a class="nav-link" href="education.html">Formation</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">
+          <span class="theme-indicator" aria-hidden="true"></span>
+          <span data-theme-label>Thème : Clair</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-masthead">
+      <div class="container masthead-grid">
+        <div>
+          <div class="page-kicker">SEC-03 / Réalisations personnelles</div>
+          <h1 class="page-title">Projets</h1>
+          <p class="page-lead">Infrastructure personnelle, création d'outils, web et contributions logicielles.</p>
+        </div>
+        <div class="masthead-meta" aria-label="Métadonnées de page">
+          <div class="masthead-meta-row"><span>Source</span><span class="masthead-meta-val">projects.json</span></div>
+          <div class="masthead-meta-row"><span>Mise à jour</span><span class="masthead-meta-val" id="meta-updated">—</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="projects-flow" id="projects-list">
+          <div class="status-panel">Chargement des projets...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div id="footer-meta">Chargement...</div>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/projects.js"></script>
+</body>
+</html>

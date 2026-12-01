@@ -1,0 +1,50 @@
+{
+  "domains": [
+    {
+      "id": "DOM-01",
+      "name": "Systèmes & Annuaire",
+      "summary": "Administration, durcissement et gestion des identités sur environnements UNIX et Windows.",
+      "items": [
+        "Système UNIX (macOS, BSD, GNU/Linux)",
+        "Sécurité Samba AD-DC",
+        "Windows Server (2008 à 2022)"
+      ]
+    },
+    {
+      "id": "DOM-02",
+      "name": "Sécurité, Détection & Réseau",
+      "summary": "Supervision de la sécurité, remédiation et cloisonnement réseau.",
+      "items": [
+        "Wazuh & Outils SIEM",
+        "EDR Cybereason et SentinelOne",
+        "Réseau (OPNsense, VPN IPSec)"
+      ]
+    },
+    {
+      "id": "DOM-03",
+      "name": "Virtualisation & Conteneurisation",
+      "summary": "Déploiement et isolation de services sur infrastructures open-source.",
+      "items": [
+        "Proxmox VE & Hyper-V",
+        "Docker / LXC / Podman"
+      ]
+    },
+    {
+      "id": "DOM-04",
+      "name": "Automatisation & Outillage",
+      "summary": "Scripting système et gestion de version.",
+      "items": [
+        "Scripting shell",
+        "Git"
+      ]
+    }
+  ],
+  "soft": [
+    "Curieux",
+    "Rigoureux",
+    "Créatif",
+    "Esprit d'initiative",
+    "Vision long terme",
+    "Pensée analytique"
+  ]
+}
