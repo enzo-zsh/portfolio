@@ -23,7 +23,7 @@ export async function initCommon() {
 }
 
 function hydrateChrome(profile, contact) {
-  if (profile.name && document.title.includes('—')) {
+  if (profile.name && document.title.includes('—') && !document.title.includes(profile.name)) {
     const pagePart = document.title.split('—')[0].trim();
     document.title = `${pagePart} — ${profile.name}`;
   }
